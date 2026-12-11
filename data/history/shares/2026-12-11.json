@@ -1,0 +1,4298 @@
+{
+  "TIME 글로벌탑픽액티브": [
+    [
+      "VT US EQUITY",
+      "Vanguard Total World Stock ETF",
+      "780",
+      "28.74"
+    ],
+    [
+      "SPGM US EQUITY",
+      "State Street SPDR Portfolio MSCI Global Stock Market ETF",
+      "1,434",
+      "28.56"
+    ],
+    [
+      "ACWI US EQUITY",
+      "iShares MSCI ACWI ETF",
+      "761",
+      "28.13"
+    ],
+    [
+      "URTH US EQUITY",
+      "iShares MSCI World ETF",
+      "287",
+      "13.89"
+    ]
+  ],
+  "TIME K신재생에너지액티브": [
+    [
+      "006400",
+      "삼성SDI",
+      "459",
+      "10.75"
+    ],
+    [
+      "112610",
+      "씨에스윈드",
+      "4,248",
+      "9.07"
+    ],
+    [
+      "022100",
+      "포스코DX",
+      "6,587",
+      "8.60"
+    ],
+    [
+      "009830",
+      "한화솔루션",
+      "6,823",
+      "7.87"
+    ],
+    [
+      "000880",
+      "한화",
+      "1,420",
+      "6.74"
+    ],
+    [
+      "005930",
+      "삼성전자",
+      "720",
+      "6.66"
+    ],
+    [
+      "000660",
+      "SK하이닉스",
+      "106",
+      "6.66"
+    ],
+    [
+      "336260",
+      "두산퓨얼셀",
+      "4,373",
+      "6.39"
+    ],
+    [
+      "005380",
+      "현대차",
+      "360",
+      "4.96"
+    ],
+    [
+      "100090",
+      "SK오션플랜트",
+      "9,002",
+      "4.54"
+    ],
+    [
+      "005490",
+      "POSCO홀딩스",
+      "240",
+      "3.40"
+    ],
+    [
+      "009150",
+      "삼성전기",
+      "63",
+      "3.04"
+    ],
+    [
+      "012330",
+      "현대모비스",
+      "150",
+      "2.84"
+    ],
+    [
+      "034730",
+      "SK",
+      "95",
+      "2.83"
+    ],
+    [
+      "010120",
+      "LS ELECTRIC",
+      "280",
+      "2.13"
+    ],
+    [
+      "000270",
+      "기아",
+      "350",
+      "1.70"
+    ],
+    [
+      "078930",
+      "GS",
+      "377",
+      "1.68"
+    ],
+    [
+      "051910",
+      "LG화학",
+      "128",
+      "1.65"
+    ],
+    [
+      "009540",
+      "HD한국조선해양",
+      "127",
+      "1.59"
+    ],
+    [
+      "000500",
+      "가온전선",
+      "100",
+      "1.32"
+    ],
+    [
+      "010140",
+      "삼성중공업",
+      "1,637",
+      "1.28"
+    ],
+    [
+      "066570",
+      "LG전자",
+      "167",
+      "1.28"
+    ],
+    [
+      "178320",
+      "서진시스템",
+      "507",
+      "0.75"
+    ],
+    [
+      "062040",
+      "산일전기",
+      "100",
+      "0.68"
+    ],
+    [
+      "011930",
+      "신성이엔지",
+      "1,003",
+      "0.59"
+    ],
+    [
+      "004020",
+      "현대제철",
+      "260",
+      "0.40"
+    ]
+  ],
+  "TIME 글로벌바이오액티브": [
+    [
+      "LLY US EQUITY",
+      "Eli Lilly & Co",
+      "41",
+      "12.36"
+    ],
+    [
+      "MRNA US EQUITY",
+      "Moderna Inc",
+      "96",
+      "5.15"
+    ],
+    [
+      "RVTY US EQUITY",
+      "Revvity Inc",
+      "146",
+      "4.74"
+    ],
+    [
+      "ABBV US EQUITY",
+      "AbbVie Inc",
+      "75",
+      "4.68"
+    ],
+    [
+      "GMAB US EQUITY",
+      "Genmab A/S",
+      "361",
+      "4.42"
+    ],
+    [
+      "AZN LN EQUITY",
+      "AstraZeneca PLC",
+      "102",
+      "4.12"
+    ],
+    [
+      "RELX US EQUITY",
+      "RELX PLC",
+      "422",
+      "3.91"
+    ],
+    [
+      "JNJ US EQUITY",
+      "Johnson & Johnson",
+      "68",
+      "3.88"
+    ],
+    [
+      "SNY US EQUITY",
+      "Sanofi SA",
+      "315",
+      "3.64"
+    ],
+    [
+      "TMO US EQUITY",
+      "Thermo Fisher Scientific Inc",
+      "24",
+      "3.58"
+    ],
+    [
+      "BIIB US EQUITY",
+      "Biogen Inc",
+      "53",
+      "3.43"
+    ],
+    [
+      "REGN US EQUITY",
+      "Regeneron Pharmaceuticals Inc",
+      "15",
+      "3.38"
+    ],
+    [
+      "ROIV US EQUITY",
+      "Roivant Sciences Ltd",
+      "334",
+      "3.28"
+    ],
+    [
+      "ILMN US EQUITY",
+      "Illumina Inc",
+      "71",
+      "3.22"
+    ],
+    [
+      "AMGN US EQUITY",
+      "Amgen Inc",
+      "30",
+      "3.10"
+    ],
+    [
+      "VTRS US EQUITY",
+      "Viatris Inc",
+      "663",
+      "2.87"
+    ],
+    [
+      "GILD US EQUITY",
+      "Gilead Sciences Inc",
+      "78",
+      "2.87"
+    ],
+    [
+      "ABT US EQUITY",
+      "Abbott Laboratories",
+      "122",
+      "2.75"
+    ],
+    [
+      "UTHR US EQUITY",
+      "United Therapeutics Corp",
+      "22",
+      "2.61"
+    ],
+    [
+      "IQV US EQUITY",
+      "IQVIA Holdings Inc",
+      "46",
+      "2.57"
+    ],
+    [
+      "TEVA US EQUITY",
+      "Teva Pharmaceutical Industries Ltd",
+      "306",
+      "2.52"
+    ],
+    [
+      "GSK US EQUITY",
+      "GSK PLC",
+      "225",
+      "2.48"
+    ],
+    [
+      "MRK US EQUITY",
+      "Merck & Co Inc",
+      "75",
+      "2.28"
+    ],
+    [
+      "TAK US EQUITY",
+      "Takeda Pharmaceutical Co Ltd",
+      "411",
+      "1.96"
+    ],
+    [
+      "NVS US EQUITY",
+      "Novartis AG",
+      "55",
+      "1.84"
+    ],
+    [
+      "ALNY US EQUITY",
+      "Alnylam Pharmaceuticals Inc",
+      "46",
+      "1.77"
+    ],
+    [
+      "NTRA US EQUITY",
+      "Natera Inc",
+      "27",
+      "1.72"
+    ],
+    [
+      "BMY US EQUITY",
+      "Bristol-Myers Squibb Co",
+      "108",
+      "1.44"
+    ],
+    [
+      "PFE US EQUITY",
+      "Pfizer Inc",
+      "166",
+      "1.01"
+    ],
+    [
+      "RVMD US EQUITY",
+      "Revolution Medicines Inc",
+      "24",
+      "0.95"
+    ],
+    [
+      "GH US EQUITY",
+      "Guardant Health Inc",
+      "16",
+      "0.56"
+    ],
+    [
+      "TWST US EQUITY",
+      "Twist Bioscience Corp",
+      "17",
+      "0.40"
+    ],
+    [
+      "ICLR US EQUITY",
+      "ICON PLC",
+      "2",
+      "0.09"
+    ],
+    [
+      "NVO US EQUITY",
+      "Novo Nordisk A/S",
+      "2",
+      "0.02"
+    ]
+  ],
+  "TIME 글로벌우주테크&방산액티브": [
+    [
+      "GE US EQUITY",
+      "General Electric Co",
+      "202",
+      "10.70"
+    ],
+    [
+      "RTX US EQUITY",
+      "RTX Corp",
+      "328",
+      "10.32"
+    ],
+    [
+      "SPCX US EQUITY",
+      "Space Exploration Technologies Corp",
+      "379",
+      "8.00"
+    ],
+    [
+      "LMT US EQUITY",
+      "Lockheed Martin Corp",
+      "75",
+      "7.13"
+    ],
+    [
+      "SAF FP EQUITY",
+      "Safran SA",
+      "106",
+      "5.60"
+    ],
+    [
+      "HWM US EQUITY",
+      "Howmet Aerospace Inc",
+      "137",
+      "4.89"
+    ],
+    [
+      "RR/ LN EQUITY",
+      "Rolls-Royce Holdings PLC",
+      "1,682",
+      "4.73"
+    ],
+    [
+      "AIR FP EQUITY",
+      "Airbus SE",
+      "136",
+      "4.57"
+    ],
+    [
+      "GD US EQUITY",
+      "General Dynamics Corp",
+      "75",
+      "4.35"
+    ],
+    [
+      "NOC US EQUITY",
+      "Northrop Grumman Corp",
+      "47",
+      "4.11"
+    ],
+    [
+      "TDG US EQUITY",
+      "TransDigm Group Inc",
+      "18",
+      "3.52"
+    ],
+    [
+      "LHX US EQUITY",
+      "L3Harris Technologies Inc",
+      "79",
+      "3.18"
+    ],
+    [
+      "MOG/A US EQUITY",
+      "Moog Inc",
+      "59",
+      "3.09"
+    ],
+    [
+      "PLTR US EQUITY",
+      "Palantir Technologies Inc",
+      "106",
+      "3.06"
+    ],
+    [
+      "RKLB US EQUITY",
+      "Rocket Lab Corp",
+      "317",
+      "2.82"
+    ],
+    [
+      "TDY US EQUITY",
+      "Teledyne Technologies Inc",
+      "22",
+      "2.23"
+    ],
+    [
+      "SAABB SS EQUITY",
+      "Saab AB",
+      "169",
+      "1.78"
+    ],
+    [
+      "012450",
+      "한화에어로스페이스",
+      "19",
+      "1.59"
+    ],
+    [
+      "HON US EQUITY",
+      "Honeywell International Inc",
+      "44",
+      "1.59"
+    ],
+    [
+      "AXON US EQUITY",
+      "Axon Enterprise Inc",
+      "25",
+      "1.57"
+    ],
+    [
+      "HO FP EQUITY",
+      "Thales SA",
+      "33",
+      "1.46"
+    ],
+    [
+      "RHM GY EQUITY",
+      "Rheinmetall AG",
+      "11",
+      "1.45"
+    ],
+    [
+      "BSP GY EQUITY",
+      "BAE Systems PLC",
+      "322",
+      "1.35"
+    ],
+    [
+      "CW US EQUITY",
+      "Curtiss-Wright Corp",
+      "13",
+      "0.96"
+    ],
+    [
+      "FTAI US EQUITY",
+      "FTAI Aviation Ltd",
+      "30",
+      "0.87"
+    ],
+    [
+      "HEI US EQUITY",
+      "HEICO Corp",
+      "14",
+      "0.77"
+    ],
+    [
+      "272210",
+      "한화시스템",
+      "87",
+      "0.68"
+    ],
+    [
+      "295310",
+      "에이치브이엠",
+      "80",
+      "0.61"
+    ],
+    [
+      "347700",
+      "스피어",
+      "211",
+      "0.59"
+    ],
+    [
+      "7012 JP EQUITY",
+      "Kawasaki Heavy Industries Ltd",
+      "345",
+      "0.59"
+    ],
+    [
+      "7011 JP EQUITY",
+      "Mitsubishi Heavy Industries Ltd",
+      "200",
+      "0.58"
+    ]
+  ],
+  "TIME 미국S&P500액티브": [
+    [
+      "ESZ6 INDEX",
+      "S&P500 EMINI FUT DEC 2026",
+      "0",
+      "8.69"
+    ],
+    [
+      "SPY US EQUITY",
+      "State Street SPDR S&P 500 ETF Trust",
+      "50",
+      "8.67"
+    ],
+    [
+      "AAPL US EQUITY",
+      "Apple Inc",
+      "80",
+      "6.75"
+    ],
+    [
+      "MSFT US EQUITY",
+      "Microsoft Corp",
+      "48",
+      "5.26"
+    ],
+    [
+      "GOOGL US EQUITY",
+      "Alphabet Inc",
+      "77",
+      "5.21"
+    ],
+    [
+      "NVDA US EQUITY",
+      "NVIDIA Corp",
+      "136",
+      "4.32"
+    ],
+    [
+      "BRK/B US EQUITY",
+      "Berkshire Hathaway Inc",
+      "26",
+      "3.56"
+    ],
+    [
+      "AMZN US EQUITY",
+      "Amazon.com Inc",
+      "57",
+      "3.51"
+    ],
+    [
+      "META US EQUITY",
+      "Meta Platforms Inc",
+      "19",
+      "2.96"
+    ],
+    [
+      "AVGO US EQUITY",
+      "Broadcom Inc",
+      "32",
+      "2.42"
+    ],
+    [
+      "LLY US EQUITY",
+      "Eli Lilly & Co",
+      "7",
+      "2.36"
+    ],
+    [
+      "CVX US EQUITY",
+      "Chevron Corp",
+      "44",
+      "2.24"
+    ],
+    [
+      "TSM US EQUITY",
+      "Taiwan Semiconductor Manufacturing Co Ltd",
+      "24",
+      "1.96"
+    ],
+    [
+      "JNJ US EQUITY",
+      "Johnson & Johnson",
+      "30",
+      "1.91"
+    ],
+    [
+      "AMD US EQUITY",
+      "Advanced Micro Devices Inc",
+      "16",
+      "1.68"
+    ],
+    [
+      "V US EQUITY",
+      "Visa Inc",
+      "15",
+      "1.58"
+    ],
+    [
+      "PLTR US EQUITY",
+      "Palantir Technologies Inc",
+      "35",
+      "1.58"
+    ],
+    [
+      "TSLA US EQUITY",
+      "Tesla Inc",
+      "18",
+      "1.50"
+    ],
+    [
+      "XLV US EQUITY",
+      "State Street Health Care Select Sector SPDR ETF",
+      "33",
+      "1.45"
+    ],
+    [
+      "KO US EQUITY",
+      "Coca-Cola Co/The",
+      "62",
+      "1.43"
+    ],
+    [
+      "PANW US EQUITY",
+      "Palo Alto Networks Inc",
+      "13",
+      "1.42"
+    ],
+    [
+      "LIN US EQUITY",
+      "Linde PLC",
+      "11",
+      "1.37"
+    ],
+    [
+      "JPM US EQUITY",
+      "JPMorgan Chase & Co",
+      "16",
+      "1.20"
+    ],
+    [
+      "IBM US EQUITY",
+      "International Business Machines Corp",
+      "16",
+      "1.09"
+    ],
+    [
+      "SBUX US EQUITY",
+      "Starbucks Corp",
+      "42",
+      "1.09"
+    ],
+    [
+      "RTX US EQUITY",
+      "RTX Corp",
+      "21",
+      "1.03"
+    ],
+    [
+      "BE US EQUITY",
+      "Bloom Energy Corp",
+      "21",
+      "0.97"
+    ],
+    [
+      "MA US EQUITY",
+      "Mastercard Inc",
+      "6",
+      "0.97"
+    ],
+    [
+      "CRWD US EQUITY",
+      "Crowdstrike Holdings Inc",
+      "16",
+      "0.94"
+    ],
+    [
+      "XOM US EQUITY",
+      "ExxonMobil Holdings Corp",
+      "24",
+      "0.94"
+    ],
+    [
+      "LMT US EQUITY",
+      "Lockheed Martin Corp",
+      "6",
+      "0.89"
+    ],
+    [
+      "TXN US EQUITY",
+      "Texas Instruments Inc",
+      "13",
+      "0.89"
+    ],
+    [
+      "MRK US EQUITY",
+      "Merck & Co Inc",
+      "25",
+      "0.85"
+    ],
+    [
+      "ANT US EQUITY",
+      "Anthropic PBC",
+      "29",
+      "0.82"
+    ],
+    [
+      "COST US EQUITY",
+      "Costco Wholesale Corp",
+      "3",
+      "0.78"
+    ],
+    [
+      "ABBV US EQUITY",
+      "AbbVie Inc",
+      "11",
+      "0.77"
+    ],
+    [
+      "WTRG US EQUITY",
+      "Essential Utilities Inc",
+      "66",
+      "0.75"
+    ],
+    [
+      "MS US EQUITY",
+      "Morgan Stanley",
+      "18",
+      "0.73"
+    ],
+    [
+      "NEE US EQUITY",
+      "NextEra Energy Inc",
+      "35",
+      "0.71"
+    ],
+    [
+      "MU US EQUITY",
+      "Micron Technology Inc",
+      "4",
+      "0.71"
+    ],
+    [
+      "H US EQUITY",
+      "Hyatt Hotels Corp",
+      "15",
+      "0.71"
+    ],
+    [
+      "CSCO US EQUITY",
+      "Cisco Systems Inc",
+      "22",
+      "0.64"
+    ],
+    [
+      "AAL US EQUITY",
+      "American Airlines Group Inc",
+      "213",
+      "0.62"
+    ],
+    [
+      "ANET US EQUITY",
+      "Arista Networks Inc",
+      "13",
+      "0.61"
+    ],
+    [
+      "ABT US EQUITY",
+      "Abbott Laboratories",
+      "23",
+      "0.58"
+    ],
+    [
+      "DIS US EQUITY",
+      "Walt Disney Co/The",
+      "18",
+      "0.57"
+    ],
+    [
+      "ETN US EQUITY",
+      "Eaton Corp PLC",
+      "7",
+      "0.56"
+    ],
+    [
+      "CME US EQUITY",
+      "CME Group Inc",
+      "7",
+      "0.54"
+    ],
+    [
+      "GEV US EQUITY",
+      "GE Vernova Inc",
+      "3",
+      "0.53"
+    ],
+    [
+      "TMO US EQUITY",
+      "Thermo Fisher Scientific Inc",
+      "3",
+      "0.50"
+    ],
+    [
+      "HOOD US EQUITY",
+      "Robinhood Markets Inc",
+      "27",
+      "0.48"
+    ],
+    [
+      "ACN US EQUITY",
+      "Accenture PLC",
+      "8",
+      "0.47"
+    ],
+    [
+      "WFC US EQUITY",
+      "Wells Fargo & Co",
+      "24",
+      "0.46"
+    ],
+    [
+      "NET US EQUITY",
+      "Cloudflare Inc",
+      "5",
+      "0.42"
+    ],
+    [
+      "CAT US EQUITY",
+      "Caterpillar Inc",
+      "3",
+      "0.41"
+    ],
+    [
+      "LUV US EQUITY",
+      "Southwest Airlines Co",
+      "36",
+      "0.37"
+    ],
+    [
+      "AMGN US EQUITY",
+      "Amgen Inc",
+      "3",
+      "0.35"
+    ],
+    [
+      "SNDK US EQUITY",
+      "Sandisk Corp",
+      "14",
+      "0.31"
+    ],
+    [
+      "AMAT US EQUITY",
+      "Applied Materials Inc",
+      "4",
+      "0.31"
+    ],
+    [
+      "GM US EQUITY",
+      "General Motors Co",
+      "15",
+      "0.30"
+    ],
+    [
+      "LNG US EQUITY",
+      "Cheniere Energy Inc",
+      "3",
+      "0.23"
+    ]
+  ],
+  "TIME K바이오액티브": [
+    [
+      "068270",
+      "셀트리온",
+      "415",
+      "16.69"
+    ],
+    [
+      "207940",
+      "삼성바이오로직스",
+      "56",
+      "14.91"
+    ],
+    [
+      "128940",
+      "한미약품",
+      "76",
+      "6.56"
+    ],
+    [
+      "009420",
+      "한올바이오파마",
+      "540",
+      "6.08"
+    ],
+    [
+      "226950",
+      "올릭스",
+      "289",
+      "5.78"
+    ],
+    [
+      "196170",
+      "알테오젠",
+      "150",
+      "4.93"
+    ],
+    [
+      "456160",
+      "지투지바이오",
+      "508",
+      "4.71"
+    ],
+    [
+      "310210",
+      "보로노이",
+      "147",
+      "4.67"
+    ],
+    [
+      "141080",
+      "리가켐바이오",
+      "349",
+      "4.10"
+    ],
+    [
+      "326030",
+      "SK바이오팜",
+      "207",
+      "3.36"
+    ],
+    [
+      "476830",
+      "알지노믹스",
+      "575",
+      "3.10"
+    ],
+    [
+      "347850",
+      "디앤디파마텍",
+      "508",
+      "2.96"
+    ],
+    [
+      "298380",
+      "에이비엘바이오",
+      "332",
+      "2.82"
+    ],
+    [
+      "468530",
+      "프로티나",
+      "168",
+      "2.20"
+    ],
+    [
+      "950260",
+      "인제니아테라퓨틱스(Reg.S)",
+      "298",
+      "1.58"
+    ],
+    [
+      "491000",
+      "리브스메드",
+      "168",
+      "1.49"
+    ],
+    [
+      "086450",
+      "동국제약",
+      "287",
+      "1.41"
+    ],
+    [
+      "389470",
+      "인벤티지랩",
+      "330",
+      "1.38"
+    ],
+    [
+      "237690",
+      "에스티팜",
+      "89",
+      "1.34"
+    ],
+    [
+      "039200",
+      "오스코텍",
+      "226",
+      "1.30"
+    ],
+    [
+      "000100",
+      "유한양행",
+      "87",
+      "1.26"
+    ],
+    [
+      "214450",
+      "파마리서치",
+      "24",
+      "1.10"
+    ],
+    [
+      "328130",
+      "루닛",
+      "300",
+      "0.94"
+    ],
+    [
+      "028300",
+      "HLB",
+      "165",
+      "0.85"
+    ],
+    [
+      "397030",
+      "에이프릴바이오",
+      "258",
+      "0.82"
+    ],
+    [
+      "006280",
+      "녹십자",
+      "35",
+      "0.80"
+    ],
+    [
+      "340450",
+      "지씨지놈",
+      "281",
+      "0.55"
+    ],
+    [
+      "145020",
+      "휴젤",
+      "12",
+      "0.47"
+    ],
+    [
+      "458870",
+      "씨어스",
+      "137",
+      "0.44"
+    ]
+  ],
+  "TIME 차이나AI테크액티브": [
+    [
+      "981 HK EQUITY",
+      "Semiconductor Manufacturing International Corp",
+      "4,535",
+      "6.32"
+    ],
+    [
+      "1347 HK EQUITY",
+      "Hua Hong Grace Semiconductor Ltd",
+      "2,229",
+      "4.71"
+    ],
+    [
+      "100 HK EQUITY",
+      "Minimax Group Inc",
+      "944",
+      "4.48"
+    ],
+    [
+      "300308 CH EQUITY",
+      "Zhongji Innolight Co Ltd",
+      "309",
+      "3.93"
+    ],
+    [
+      "2383 TT EQUITY",
+      "Elite Material Co Ltd",
+      "158",
+      "3.92"
+    ],
+    [
+      "300502 CH EQUITY",
+      "Eoptolink Technology Inc Ltd",
+      "654",
+      "3.65"
+    ],
+    [
+      "688017 CH EQUITY",
+      "Leader Harmonious Drive Systems Co Ltd",
+      "399",
+      "3.57"
+    ],
+    [
+      "002371 CH EQUITY",
+      "NAURA Technology Group Co Ltd",
+      "212",
+      "3.54"
+    ],
+    [
+      "688256 CH EQUITY",
+      "Cambricon Technologies Corp Ltd",
+      "108",
+      "3.51"
+    ],
+    [
+      "2409 TT EQUITY",
+      "AUO Corp",
+      "22,201",
+      "3.37"
+    ],
+    [
+      "688041 CH EQUITY",
+      "Hygon Information Technology Co Ltd",
+      "481",
+      "3.27"
+    ],
+    [
+      "3189 TT EQUITY",
+      "Kinsus Interconnect Technology Corp",
+      "971",
+      "2.98"
+    ],
+    [
+      "HCTZ6 INDEX",
+      "HSTECH INDEX FUT DEC 2026",
+      "1",
+      "2.83"
+    ],
+    [
+      "9660 HK EQUITY",
+      "Horizon Robotics",
+      "31,876",
+      "2.73"
+    ],
+    [
+      "700 HK EQUITY",
+      "Tencent Holdings Ltd",
+      "289",
+      "2.69"
+    ],
+    [
+      "9880 HK EQUITY",
+      "UBTech Robotics Corp Ltd",
+      "1,461",
+      "2.43"
+    ],
+    [
+      "688012 CH EQUITY",
+      "Advanced Micro-Fabrication Equipment Inc China",
+      "289",
+      "2.43"
+    ],
+    [
+      "1810 HK EQUITY",
+      "Xiaomi Corp",
+      "3,645",
+      "2.41"
+    ],
+    [
+      "6770 TT EQUITY",
+      "Powerchip Semiconductor Manufacturing Corp",
+      "7,448",
+      "2.37"
+    ],
+    [
+      "3711 TT EQUITY",
+      "ASE Technology Holding Co Ltd",
+      "671",
+      "2.24"
+    ],
+    [
+      "2345 TT EQUITY",
+      "Accton Technology Corp",
+      "207",
+      "2.18"
+    ],
+    [
+      "9988 HK EQUITY",
+      "Alibaba Group Holding Ltd",
+      "944",
+      "2.17"
+    ],
+    [
+      "2303 TT EQUITY",
+      "United Microelectronics Corp",
+      "3,819",
+      "2.10"
+    ],
+    [
+      "2330 TT EQUITY",
+      "Taiwan Semiconductor Manufacturing Co Ltd",
+      "155",
+      "2.09"
+    ],
+    [
+      "2454 TT EQUITY",
+      "MediaTek Inc",
+      "88",
+      "2.01"
+    ],
+    [
+      "2513 HK EQUITY",
+      "Z AI Co Ltd",
+      "195",
+      "1.99"
+    ],
+    [
+      "3481 TT EQUITY",
+      "Innolux Corp",
+      "8,681",
+      "1.81"
+    ],
+    [
+      "9999 HK EQUITY",
+      "NetEase Inc",
+      "398",
+      "1.78"
+    ],
+    [
+      "HSAI US EQUITY",
+      "Hesai Group",
+      "594",
+      "1.64"
+    ],
+    [
+      "2382 TT EQUITY",
+      "Quanta Computer Inc",
+      "918",
+      "1.56"
+    ],
+    [
+      "4938 TT EQUITY",
+      "Pegatron Corp",
+      "2,886",
+      "1.52"
+    ],
+    [
+      "1888 HK EQUITY",
+      "Kingboard Laminates Holdings Ltd",
+      "2,296",
+      "1.43"
+    ],
+    [
+      "9911 HK EQUITY",
+      "Newborn Town Inc",
+      "6,424",
+      "1.37"
+    ],
+    [
+      "3750 HK EQUITY",
+      "Contemporary Amperex Technology Co Ltd",
+      "164",
+      "1.29"
+    ],
+    [
+      "1024 HK EQUITY",
+      "Kuaishou Technology",
+      "2,208",
+      "1.22"
+    ],
+    [
+      "2706 HK EQUITY",
+      "Beijing Haizhi Technology Group Co Ltd",
+      "1,830",
+      "1.08"
+    ],
+    [
+      "2408 TT EQUITY",
+      "Nanya Technology Corp",
+      "493",
+      "0.98"
+    ],
+    [
+      "3034 TT EQUITY",
+      "Novatek Microelectronics Corp",
+      "268",
+      "0.75"
+    ],
+    [
+      "002865 CH EQUITY",
+      "Hainan Drinda New Energy Technology Co Ltd",
+      "742",
+      "0.70"
+    ],
+    [
+      "3037 TT EQUITY",
+      "Unimicron Technology Corp",
+      "162",
+      "0.69"
+    ],
+    [
+      "9888 HK EQUITY",
+      "Baidu Inc",
+      "282",
+      "0.47"
+    ],
+    [
+      "6415 TT EQUITY",
+      "Silergy Corp",
+      "225",
+      "0.44"
+    ],
+    [
+      "3986 HK EQUITY",
+      "GigaDevice Semiconductor Inc",
+      "59",
+      "0.40"
+    ]
+  ],
+  "TIME 글로벌AI인공지능액티브": [
+    [
+      "IBM US EQUITY",
+      "International Business Machines Corp",
+      "167",
+      "7.32"
+    ],
+    [
+      "AMZN US EQUITY",
+      "Amazon.com Inc",
+      "111",
+      "4.42"
+    ],
+    [
+      "NQZ6 INDEX",
+      "NASDAQ 100 E-MINI INDEX DEC 2026",
+      "0",
+      "4.15"
+    ],
+    [
+      "AMD US EQUITY",
+      "Advanced Micro Devices Inc",
+      "54",
+      "3.65"
+    ],
+    [
+      "MSFT US EQUITY",
+      "Microsoft Corp",
+      "48",
+      "3.40"
+    ],
+    [
+      "PANW US EQUITY",
+      "Palo Alto Networks Inc",
+      "48",
+      "3.38"
+    ],
+    [
+      "META US EQUITY",
+      "Meta Platforms Inc",
+      "32",
+      "3.22"
+    ],
+    [
+      "GOOG US EQUITY",
+      "Alphabet Inc",
+      "73",
+      "3.14"
+    ],
+    [
+      "0043Y0",
+      "TIME 차이나AI테크액티브",
+      "2,042",
+      "3.04"
+    ],
+    [
+      "CRWD US EQUITY",
+      "Crowdstrike Holdings Inc",
+      "77",
+      "2.93"
+    ],
+    [
+      "ANT US EQUITY",
+      "Anthropic PBC",
+      "159",
+      "2.91"
+    ],
+    [
+      "QCOM US EQUITY",
+      "QUALCOMM Inc",
+      "106",
+      "2.64"
+    ],
+    [
+      "SNOW US EQUITY",
+      "Snowflake Inc",
+      "52",
+      "2.35"
+    ],
+    [
+      "ACN US EQUITY",
+      "Accenture PLC",
+      "60",
+      "2.26"
+    ],
+    [
+      "QNT US EQUITY",
+      "Quantinuum Inc",
+      "266",
+      "2.26"
+    ],
+    [
+      "OKTA US EQUITY",
+      "Okta Inc",
+      "70",
+      "2.26"
+    ],
+    [
+      "SAP US EQUITY",
+      "SAP SE",
+      "70",
+      "2.24"
+    ],
+    [
+      "NOW US EQUITY",
+      "ServiceNow Inc",
+      "168",
+      "2.18"
+    ],
+    [
+      "STX US EQUITY",
+      "Seagate Technology Holdings PLC",
+      "25",
+      "2.08"
+    ],
+    [
+      "BE US EQUITY",
+      "Bloom Energy Corp",
+      "69",
+      "2.06"
+    ],
+    [
+      "INTC US EQUITY",
+      "Intel Corp",
+      "225",
+      "2.00"
+    ],
+    [
+      "SNDK US EQUITY",
+      "Sandisk Corp",
+      "135",
+      "1.95"
+    ],
+    [
+      "277810",
+      "레인보우로보틱스",
+      "30",
+      "1.93"
+    ],
+    [
+      "LITE US EQUITY",
+      "Lumentum Holdings Inc",
+      "19",
+      "1.71"
+    ],
+    [
+      "6702 JP EQUITY",
+      "Fujitsu Ltd",
+      "426",
+      "1.65"
+    ],
+    [
+      "9880 HK EQUITY",
+      "UBTech Robotics Corp Ltd",
+      "1,301",
+      "1.60"
+    ],
+    [
+      "009150",
+      "삼성전기",
+      "14",
+      "1.60"
+    ],
+    [
+      "TSLA US EQUITY",
+      "Tesla Inc",
+      "29",
+      "1.56"
+    ],
+    [
+      "ANET US EQUITY",
+      "Arista Networks Inc",
+      "50",
+      "1.51"
+    ],
+    [
+      "TSM US EQUITY",
+      "Taiwan Semiconductor Manufacturing Co Ltd",
+      "28",
+      "1.48"
+    ],
+    [
+      "WDC US EQUITY",
+      "Western Digital Corp",
+      "30",
+      "1.46"
+    ],
+    [
+      "IONQ US EQUITY",
+      "IonQ Inc",
+      "292",
+      "1.45"
+    ],
+    [
+      "ROP US EQUITY",
+      "Roper Technologies Inc",
+      "19",
+      "1.42"
+    ],
+    [
+      "NVDA US EQUITY",
+      "NVIDIA Corp",
+      "56",
+      "1.15"
+    ],
+    [
+      "BABA US EQUITY",
+      "Alibaba Group Holding Ltd",
+      "81",
+      "1.10"
+    ],
+    [
+      "SKHY US EQUITY",
+      "SK hynix Inc",
+      "52",
+      "1.08"
+    ],
+    [
+      "NTAP US EQUITY",
+      "NetApp Inc",
+      "38",
+      "1.06"
+    ],
+    [
+      "6981 JP EQUITY",
+      "Murata Manufacturing Co Ltd",
+      "198",
+      "1.03"
+    ],
+    [
+      "9660 HK EQUITY",
+      "Horizon Robotics",
+      "15,871",
+      "1.00"
+    ],
+    [
+      "AVGO US EQUITY",
+      "Broadcom Inc",
+      "19",
+      "0.93"
+    ],
+    [
+      "NET US EQUITY",
+      "Cloudflare Inc",
+      "17",
+      "0.92"
+    ],
+    [
+      "EBAY US EQUITY",
+      "eBay Inc",
+      "55",
+      "0.91"
+    ],
+    [
+      "ASML US EQUITY",
+      "ASML Holding NV",
+      "4",
+      "0.81"
+    ],
+    [
+      "CRM US EQUITY",
+      "Salesforce Inc",
+      "27",
+      "0.73"
+    ],
+    [
+      "TER US EQUITY",
+      "Teradyne Inc",
+      "20",
+      "0.71"
+    ],
+    [
+      "1347 HK EQUITY",
+      "Hua Hong Grace Semiconductor Ltd",
+      "448",
+      "0.70"
+    ],
+    [
+      "981 HK EQUITY",
+      "Semiconductor Manufacturing International Corp",
+      "642",
+      "0.66"
+    ],
+    [
+      "002371 CH EQUITY",
+      "NAURA Technology Group Co Ltd",
+      "52",
+      "0.64"
+    ],
+    [
+      "300308 CH EQUITY",
+      "Zhongji Innolight Co Ltd",
+      "57",
+      "0.53"
+    ],
+    [
+      "300502 CH EQUITY",
+      "Eoptolink Technology Inc Ltd",
+      "126",
+      "0.52"
+    ]
+  ],
+  "TIME Korea플러스배당액티브": [
+    [
+      "000660",
+      "SK하이닉스",
+      "27",
+      "7.33"
+    ],
+    [
+      "105560",
+      "KB금융",
+      "149",
+      "4.89"
+    ],
+    [
+      "316140",
+      "우리금융지주",
+      "699",
+      "4.89"
+    ],
+    [
+      "005935",
+      "삼성전자우",
+      "132",
+      "4.49"
+    ],
+    [
+      "175330",
+      "JB금융지주",
+      "801",
+      "4.14"
+    ],
+    [
+      "005930",
+      "삼성전자",
+      "101",
+      "4.04"
+    ],
+    [
+      "086790",
+      "하나금융지주",
+      "150",
+      "4.03"
+    ],
+    [
+      "005830",
+      "DB손해보험",
+      "101",
+      "3.67"
+    ],
+    [
+      "003550",
+      "LG",
+      "138",
+      "3.18"
+    ],
+    [
+      "024110",
+      "기업은행",
+      "699",
+      "2.95"
+    ],
+    [
+      "138930",
+      "BNK금융지주",
+      "995",
+      "2.91"
+    ],
+    [
+      "028050",
+      "삼성E&A",
+      "199",
+      "2.83"
+    ],
+    [
+      "071050",
+      "한국금융지주",
+      "84",
+      "2.79"
+    ],
+    [
+      "028260",
+      "삼성물산",
+      "41",
+      "2.73"
+    ],
+    [
+      "138040",
+      "메리츠금융지주",
+      "100",
+      "2.71"
+    ],
+    [
+      "267250",
+      "HD현대",
+      "80",
+      "2.71"
+    ],
+    [
+      "039490",
+      "키움증권",
+      "49",
+      "2.50"
+    ],
+    [
+      "001040",
+      "CJ",
+      "79",
+      "2.33"
+    ],
+    [
+      "016360",
+      "삼성증권",
+      "119",
+      "2.10"
+    ],
+    [
+      "032830",
+      "삼성생명",
+      "34",
+      "2.04"
+    ],
+    [
+      "034730",
+      "SK",
+      "15",
+      "1.93"
+    ],
+    [
+      "078930",
+      "GS",
+      "100",
+      "1.93"
+    ],
+    [
+      "402340",
+      "SK스퀘어",
+      "12",
+      "1.91"
+    ],
+    [
+      "033780",
+      "KT&G",
+      "49",
+      "1.76"
+    ],
+    [
+      "000810",
+      "삼성화재",
+      "14",
+      "1.70"
+    ],
+    [
+      "003490",
+      "대한항공",
+      "249",
+      "1.70"
+    ],
+    [
+      "006800",
+      "미래에셋증권",
+      "300",
+      "1.68"
+    ],
+    [
+      "004170",
+      "신세계",
+      "30",
+      "1.67"
+    ],
+    [
+      "005940",
+      "NH투자증권",
+      "307",
+      "1.64"
+    ],
+    [
+      "017670",
+      "SK텔레콤",
+      "97",
+      "1.53"
+    ],
+    [
+      "003530",
+      "한화투자증권",
+      "1,798",
+      "1.49"
+    ],
+    [
+      "003470",
+      "유안타증권",
+      "1,494",
+      "1.35"
+    ],
+    [
+      "004800",
+      "효성",
+      "38",
+      "1.27"
+    ],
+    [
+      "055550",
+      "신한지주",
+      "60",
+      "1.18"
+    ],
+    [
+      "004370",
+      "농심",
+      "14",
+      "1.08"
+    ],
+    [
+      "000270",
+      "기아",
+      "49",
+      "1.03"
+    ],
+    [
+      "000880",
+      "한화",
+      "49",
+      "1.01"
+    ],
+    [
+      "030200",
+      "KT",
+      "99",
+      "0.97"
+    ],
+    [
+      "006260",
+      "LS",
+      "19",
+      "0.94"
+    ],
+    [
+      "005380",
+      "현대차",
+      "9",
+      "0.54"
+    ],
+    [
+      "139130",
+      "iM금융지주",
+      "136",
+      "0.48"
+    ],
+    [
+      "005387",
+      "현대차2우B",
+      "12",
+      "0.39"
+    ]
+  ],
+  "TIME 미국나스닥100액티브": [
+    [
+      "GOOGL US EQUITY",
+      "Alphabet Inc",
+      "123",
+      "6.58"
+    ],
+    [
+      "MSFT US EQUITY",
+      "Microsoft Corp",
+      "74",
+      "6.42"
+    ],
+    [
+      "AAPL US EQUITY",
+      "Apple Inc",
+      "96",
+      "6.41"
+    ],
+    [
+      "BE US EQUITY",
+      "Bloom Energy Corp",
+      "158",
+      "5.79"
+    ],
+    [
+      "AMZN US EQUITY",
+      "Amazon.com Inc",
+      "98",
+      "4.78"
+    ],
+    [
+      "META US EQUITY",
+      "Meta Platforms Inc",
+      "34",
+      "4.19"
+    ],
+    [
+      "IBM US EQUITY",
+      "International Business Machines Corp",
+      "75",
+      "4.03"
+    ],
+    [
+      "PANW US EQUITY",
+      "Palo Alto Networks Inc",
+      "43",
+      "3.71"
+    ],
+    [
+      "ANT US EQUITY",
+      "Anthropic PBC",
+      "158",
+      "3.55"
+    ],
+    [
+      "NQZ6 INDEX",
+      "NASDAQ 100 E-MINI INDEX DEC 2026",
+      "0",
+      "3.06"
+    ],
+    [
+      "NVDA US EQUITY",
+      "NVIDIA Corp",
+      "111",
+      "2.79"
+    ],
+    [
+      "TSLA US EQUITY",
+      "Tesla Inc",
+      "42",
+      "2.78"
+    ],
+    [
+      "AMD US EQUITY",
+      "Advanced Micro Devices Inc",
+      "33",
+      "2.74"
+    ],
+    [
+      "AVGO US EQUITY",
+      "Broadcom Inc",
+      "44",
+      "2.64"
+    ],
+    [
+      "PLTR US EQUITY",
+      "Palantir Technologies Inc",
+      "72",
+      "2.57"
+    ],
+    [
+      "CRWD US EQUITY",
+      "Crowdstrike Holdings Inc",
+      "51",
+      "2.38"
+    ],
+    [
+      "SPCX US EQUITY",
+      "Space Exploration Technologies Corp",
+      "90",
+      "2.35"
+    ],
+    [
+      "CSCO US EQUITY",
+      "Cisco Systems Inc",
+      "85",
+      "1.94"
+    ],
+    [
+      "SKHY US EQUITY",
+      "SK hynix Inc",
+      "75",
+      "1.90"
+    ],
+    [
+      "OKTA US EQUITY",
+      "Okta Inc",
+      "46",
+      "1.82"
+    ],
+    [
+      "INTC US EQUITY",
+      "Intel Corp",
+      "161",
+      "1.76"
+    ],
+    [
+      "QNT US EQUITY",
+      "Quantinuum Inc",
+      "165",
+      "1.72"
+    ],
+    [
+      "MU US EQUITY",
+      "Micron Technology Inc",
+      "11",
+      "1.54"
+    ],
+    [
+      "ANET US EQUITY",
+      "Arista Networks Inc",
+      "41",
+      "1.51"
+    ],
+    [
+      "QCOM US EQUITY",
+      "QUALCOMM Inc",
+      "49",
+      "1.49"
+    ],
+    [
+      "LLY US EQUITY",
+      "Eli Lilly & Co",
+      "5",
+      "1.33"
+    ],
+    [
+      "NET US EQUITY",
+      "Cloudflare Inc",
+      "20",
+      "1.32"
+    ],
+    [
+      "TXN US EQUITY",
+      "Texas Instruments Inc",
+      "24",
+      "1.29"
+    ],
+    [
+      "IONQ US EQUITY",
+      "IonQ Inc",
+      "202",
+      "1.23"
+    ],
+    [
+      "STX US EQUITY",
+      "Seagate Technology Holdings PLC",
+      "11",
+      "1.12"
+    ],
+    [
+      "WDC US EQUITY",
+      "Western Digital Corp",
+      "18",
+      "1.07"
+    ],
+    [
+      "FROG US EQUITY",
+      "JFrog Ltd",
+      "45",
+      "0.93"
+    ],
+    [
+      "GEV US EQUITY",
+      "GE Vernova Inc",
+      "6",
+      "0.84"
+    ],
+    [
+      "TSM US EQUITY",
+      "Taiwan Semiconductor Manufacturing Co Ltd",
+      "13",
+      "0.84"
+    ],
+    [
+      "DELL US EQUITY",
+      "Dell Technologies Inc",
+      "11",
+      "0.74"
+    ],
+    [
+      "BSP US EQUITY",
+      "Bending Spoons SpA",
+      "93",
+      "0.73"
+    ],
+    [
+      "ALAB US EQUITY",
+      "Astera Labs Inc",
+      "20",
+      "0.73"
+    ],
+    [
+      "AGLT US EQUITY",
+      "Agility Robotics Inc",
+      "392",
+      "0.72"
+    ],
+    [
+      "SNDK US EQUITY",
+      "Sandisk Corp",
+      "40",
+      "0.71"
+    ],
+    [
+      "LITE US EQUITY",
+      "Lumentum Holdings Inc",
+      "6",
+      "0.66"
+    ],
+    [
+      "NBIS US EQUITY",
+      "Nebius Group NV",
+      "34",
+      "0.65"
+    ],
+    [
+      "MRVL US EQUITY",
+      "Marvell Technology Inc",
+      "22",
+      "0.64"
+    ],
+    [
+      "CRWV US EQUITY",
+      "CoreWeave Inc",
+      "70",
+      "0.62"
+    ],
+    [
+      "TER US EQUITY",
+      "Teradyne Inc",
+      "11",
+      "0.48"
+    ]
+  ],
+  "TIME 미국나스닥100채권혼합50액티브": [
+    [
+      "190620",
+      "ACE 단기통안채",
+      "920",
+      "16.10"
+    ],
+    [
+      "272580",
+      "TIGER 단기채권액티브",
+      "1,662",
+      "15.94"
+    ],
+    [
+      "610064",
+      "메리츠 KAP 통안채 6개월 ETN",
+      "870",
+      "8.21"
+    ],
+    [
+      "196230",
+      "RISE 단기통안채",
+      "169",
+      "3.39"
+    ],
+    [
+      "GOOGL US EQUITY",
+      "Alphabet Inc",
+      "52",
+      "3.30"
+    ],
+    [
+      "MSFT US EQUITY",
+      "Microsoft Corp",
+      "32",
+      "3.29"
+    ],
+    [
+      "AAPL US EQUITY",
+      "Apple Inc",
+      "40",
+      "3.17"
+    ],
+    [
+      "BE US EQUITY",
+      "Bloom Energy Corp",
+      "62",
+      "2.70"
+    ],
+    [
+      "AMZN US EQUITY",
+      "Amazon.com Inc",
+      "43",
+      "2.49"
+    ],
+    [
+      "META US EQUITY",
+      "Meta Platforms Inc",
+      "16",
+      "2.34"
+    ],
+    [
+      "PANW US EQUITY",
+      "Palo Alto Networks Inc",
+      "22",
+      "2.25"
+    ],
+    [
+      "122260",
+      "KIWOOM 통안채1년",
+      "122",
+      "2.18"
+    ],
+    [
+      "IBM US EQUITY",
+      "International Business Machines Corp",
+      "32",
+      "2.04"
+    ],
+    [
+      "AMD US EQUITY",
+      "Advanced Micro Devices Inc",
+      "18",
+      "1.77"
+    ],
+    [
+      "ANT US EQUITY",
+      "Anthropic PBC",
+      "64",
+      "1.70"
+    ],
+    [
+      "TSLA US EQUITY",
+      "Tesla Inc",
+      "18",
+      "1.41"
+    ],
+    [
+      "NVDA US EQUITY",
+      "NVIDIA Corp",
+      "47",
+      "1.40"
+    ],
+    [
+      "AVGO US EQUITY",
+      "Broadcom Inc",
+      "19",
+      "1.35"
+    ],
+    [
+      "PLTR US EQUITY",
+      "Palantir Technologies Inc",
+      "30",
+      "1.27"
+    ],
+    [
+      "SPCX US EQUITY",
+      "Space Exploration Technologies Corp",
+      "40",
+      "1.24"
+    ],
+    [
+      "CRWD US EQUITY",
+      "Crowdstrike Holdings Inc",
+      "20",
+      "1.11"
+    ],
+    [
+      "CSCO US EQUITY",
+      "Cisco Systems Inc",
+      "38",
+      "1.03"
+    ],
+    [
+      "LLY US EQUITY",
+      "Eli Lilly & Co",
+      "3",
+      "0.95"
+    ],
+    [
+      "OKTA US EQUITY",
+      "Okta Inc",
+      "20",
+      "0.94"
+    ],
+    [
+      "INTC US EQUITY",
+      "Intel Corp",
+      "72",
+      "0.93"
+    ],
+    [
+      "MU US EQUITY",
+      "Micron Technology Inc",
+      "5",
+      "0.83"
+    ],
+    [
+      "QCOM US EQUITY",
+      "QUALCOMM Inc",
+      "22",
+      "0.80"
+    ],
+    [
+      "ANET US EQUITY",
+      "Arista Networks Inc",
+      "18",
+      "0.79"
+    ],
+    [
+      "TXN US EQUITY",
+      "Texas Instruments Inc",
+      "12",
+      "0.77"
+    ],
+    [
+      "AMGN US EQUITY",
+      "Amgen Inc",
+      "7",
+      "0.76"
+    ],
+    [
+      "SKHY US EQUITY",
+      "SK hynix Inc",
+      "25",
+      "0.75"
+    ],
+    [
+      "760033",
+      "키움 통안채 6개월 ETN",
+      "41",
+      "0.70"
+    ],
+    [
+      "GEV US EQUITY",
+      "GE Vernova Inc",
+      "4",
+      "0.67"
+    ],
+    [
+      "STX US EQUITY",
+      "Seagate Technology Holdings PLC",
+      "5",
+      "0.60"
+    ],
+    [
+      "NET US EQUITY",
+      "Cloudflare Inc",
+      "7",
+      "0.55"
+    ],
+    [
+      "TSM US EQUITY",
+      "Taiwan Semiconductor Manufacturing Co Ltd",
+      "7",
+      "0.54"
+    ],
+    [
+      "LITE US EQUITY",
+      "Lumentum Holdings Inc",
+      "4",
+      "0.52"
+    ],
+    [
+      "QNT US EQUITY",
+      "Quantinuum Inc",
+      "41",
+      "0.51"
+    ],
+    [
+      "WDC US EQUITY",
+      "Western Digital Corp",
+      "7",
+      "0.50"
+    ],
+    [
+      "FROG US EQUITY",
+      "JFrog Ltd",
+      "19",
+      "0.47"
+    ],
+    [
+      "IONQ US EQUITY",
+      "IonQ Inc",
+      "64",
+      "0.46"
+    ],
+    [
+      "SNDK US EQUITY",
+      "Sandisk Corp",
+      "18",
+      "0.38"
+    ],
+    [
+      "BSP US EQUITY",
+      "Bending Spoons SpA",
+      "38",
+      "0.36"
+    ],
+    [
+      "MRVL US EQUITY",
+      "Marvell Technology Inc",
+      "10",
+      "0.35"
+    ],
+    [
+      "DELL US EQUITY",
+      "Dell Technologies Inc",
+      "3",
+      "0.24"
+    ]
+  ],
+  "TIME 코스피액티브": [
+    [
+      "005930",
+      "삼성전자",
+      "2,600",
+      "25.28"
+    ],
+    [
+      "000660",
+      "SK하이닉스",
+      "345",
+      "22.76"
+    ],
+    [
+      "105560",
+      "KB금융",
+      "301",
+      "2.40"
+    ],
+    [
+      "006400",
+      "삼성SDI",
+      "90",
+      "2.22"
+    ],
+    [
+      "068270",
+      "셀트리온",
+      "180",
+      "2.07"
+    ],
+    [
+      "018260",
+      "삼성에스디에스",
+      "130",
+      "1.99"
+    ],
+    [
+      "373220",
+      "LG에너지솔루션",
+      "110",
+      "1.95"
+    ],
+    [
+      "138040",
+      "메리츠금융지주",
+      "268",
+      "1.77"
+    ],
+    [
+      "402340",
+      "SK스퀘어",
+      "45",
+      "1.74"
+    ],
+    [
+      "009150",
+      "삼성전기",
+      "33",
+      "1.67"
+    ],
+    [
+      "207940",
+      "삼성바이오로직스",
+      "22",
+      "1.67"
+    ],
+    [
+      "012450",
+      "한화에어로스페이스",
+      "40",
+      "1.50"
+    ],
+    [
+      "005490",
+      "POSCO홀딩스",
+      "100",
+      "1.49"
+    ],
+    [
+      "005380",
+      "현대차",
+      "98",
+      "1.42"
+    ],
+    [
+      "032830",
+      "삼성생명",
+      "90",
+      "1.31"
+    ],
+    [
+      "034730",
+      "SK",
+      "40",
+      "1.25"
+    ],
+    [
+      "078930",
+      "GS",
+      "256",
+      "1.20"
+    ],
+    [
+      "047050",
+      "포스코인터내셔널",
+      "401",
+      "1.15"
+    ],
+    [
+      "298040",
+      "효성중공업",
+      "10",
+      "1.15"
+    ],
+    [
+      "028260",
+      "삼성물산",
+      "70",
+      "1.13"
+    ],
+    [
+      "086790",
+      "하나금융지주",
+      "171",
+      "1.12"
+    ],
+    [
+      "016360",
+      "삼성증권",
+      "240",
+      "1.03"
+    ],
+    [
+      "006260",
+      "LS",
+      "80",
+      "0.96"
+    ],
+    [
+      "055550",
+      "신한지주",
+      "197",
+      "0.94"
+    ],
+    [
+      "005940",
+      "NH투자증권",
+      "701",
+      "0.91"
+    ],
+    [
+      "012330",
+      "현대모비스",
+      "45",
+      "0.89"
+    ],
+    [
+      "003670",
+      "포스코퓨처엠",
+      "90",
+      "0.88"
+    ],
+    [
+      "039490",
+      "키움증권",
+      "70",
+      "0.87"
+    ],
+    [
+      "088350",
+      "한화생명",
+      "4,000",
+      "0.82"
+    ],
+    [
+      "004800",
+      "효성",
+      "100",
+      "0.81"
+    ],
+    [
+      "003490",
+      "대한항공",
+      "460",
+      "0.76"
+    ],
+    [
+      "017670",
+      "SK텔레콤",
+      "198",
+      "0.76"
+    ],
+    [
+      "034020",
+      "두산에너빌리티",
+      "291",
+      "0.76"
+    ],
+    [
+      "161890",
+      "한국콜마",
+      "103",
+      "0.75"
+    ],
+    [
+      "000810",
+      "삼성화재",
+      "25",
+      "0.74"
+    ],
+    [
+      "272210",
+      "한화시스템",
+      "200",
+      "0.70"
+    ],
+    [
+      "329180",
+      "HD현대중공업",
+      "50",
+      "0.69"
+    ],
+    [
+      "010140",
+      "삼성중공업",
+      "819",
+      "0.68"
+    ],
+    [
+      "010120",
+      "LS ELECTRIC",
+      "80",
+      "0.64"
+    ],
+    [
+      "278470",
+      "에이피알",
+      "40",
+      "0.63"
+    ],
+    [
+      "003550",
+      "LG",
+      "110",
+      "0.62"
+    ],
+    [
+      "128940",
+      "한미약품",
+      "25",
+      "0.62"
+    ],
+    [
+      "267250",
+      "HD현대",
+      "73",
+      "0.60"
+    ],
+    [
+      "066570",
+      "LG전자",
+      "73",
+      "0.59"
+    ],
+    [
+      "316140",
+      "우리금융지주",
+      "330",
+      "0.56"
+    ],
+    [
+      "006800",
+      "미래에셋증권",
+      "396",
+      "0.54"
+    ],
+    [
+      "267260",
+      "HD현대일렉트릭",
+      "19",
+      "0.53"
+    ],
+    [
+      "035420",
+      "NAVER",
+      "60",
+      "0.51"
+    ],
+    [
+      "051910",
+      "LG화학",
+      "36",
+      "0.49"
+    ],
+    [
+      "000880",
+      "한화",
+      "90",
+      "0.45"
+    ],
+    [
+      "375500",
+      "DL이앤씨",
+      "150",
+      "0.39"
+    ]
+  ],
+  "TIME 글로벌소비트렌드액티브": [
+    [
+      "AAPL US EQUITY",
+      "Apple Inc",
+      "86",
+      "6.56"
+    ],
+    [
+      "GOOGL US EQUITY",
+      "Alphabet Inc",
+      "102",
+      "6.24"
+    ],
+    [
+      "META US EQUITY",
+      "Meta Platforms Inc",
+      "44",
+      "6.20"
+    ],
+    [
+      "DIS US EQUITY",
+      "Walt Disney Co/The",
+      "205",
+      "5.91"
+    ],
+    [
+      "AMZN US EQUITY",
+      "Amazon.com Inc",
+      "104",
+      "5.80"
+    ],
+    [
+      "6758 JP EQUITY",
+      "Sony Group Corp",
+      "656",
+      "3.71"
+    ],
+    [
+      "NVDA US EQUITY",
+      "NVIDIA Corp",
+      "126",
+      "3.62"
+    ],
+    [
+      "WMT US EQUITY",
+      "Walmart Inc",
+      "131",
+      "3.58"
+    ],
+    [
+      "MSFT US EQUITY",
+      "Microsoft Corp",
+      "35",
+      "3.47"
+    ],
+    [
+      "161890",
+      "한국콜마",
+      "136",
+      "3.12"
+    ],
+    [
+      "SHOP CT EQUITY",
+      "Shopify Inc",
+      "84",
+      "2.80"
+    ],
+    [
+      "TTWO US EQUITY",
+      "Take-Two Interactive Software Inc",
+      "46",
+      "2.40"
+    ],
+    [
+      "ULTA US EQUITY",
+      "Ulta Beauty Inc",
+      "16",
+      "2.28"
+    ],
+    [
+      "7832 JP EQUITY",
+      "Bandai Namco Holdings Inc",
+      "219",
+      "2.12"
+    ],
+    [
+      "APP US EQUITY",
+      "AppLovin Corp",
+      "20",
+      "1.89"
+    ],
+    [
+      "TGT US EQUITY",
+      "Target Corp",
+      "45",
+      "1.67"
+    ],
+    [
+      "700 HK EQUITY",
+      "Tencent Holdings Ltd",
+      "174",
+      "1.67"
+    ],
+    [
+      "LYV US EQUITY",
+      "Live Nation Entertainment Inc",
+      "35",
+      "1.47"
+    ],
+    [
+      "CMCSA US EQUITY",
+      "Comcast Corp",
+      "249",
+      "1.47"
+    ],
+    [
+      "FWONK US EQUITY",
+      "Liberty Media Corp",
+      "59",
+      "1.44"
+    ],
+    [
+      "SPOT US EQUITY",
+      "Spotify Technology SA",
+      "10",
+      "1.40"
+    ],
+    [
+      "KR US EQUITY",
+      "Kroger Co/The",
+      "94",
+      "1.39"
+    ],
+    [
+      "MELI US EQUITY",
+      "MercadoLibre Inc",
+      "4",
+      "1.27"
+    ],
+    [
+      "EBAY US EQUITY",
+      "eBay Inc",
+      "52",
+      "1.20"
+    ],
+    [
+      "9988 HK EQUITY",
+      "Alibaba Group Holding Ltd",
+      "496",
+      "1.18"
+    ],
+    [
+      "TKO US EQUITY",
+      "TKO Group Holdings Inc",
+      "23",
+      "1.06"
+    ],
+    [
+      "U US EQUITY",
+      "Unity Software Inc",
+      "85",
+      "1.00"
+    ],
+    [
+      "SE US EQUITY",
+      "Sea Ltd",
+      "61",
+      "0.96"
+    ],
+    [
+      "ZM US EQUITY",
+      "Zoom Communications Inc",
+      "47",
+      "0.91"
+    ],
+    [
+      "9618 HK EQUITY",
+      "JD.com Inc",
+      "300",
+      "0.86"
+    ],
+    [
+      "9999 HK EQUITY",
+      "NetEase Inc",
+      "185",
+      "0.85"
+    ],
+    [
+      "WMG US EQUITY",
+      "Warner Music Group Corp",
+      "114",
+      "0.83"
+    ],
+    [
+      "MTCH US EQUITY",
+      "Match Group Inc",
+      "90",
+      "0.83"
+    ],
+    [
+      "ABNB US EQUITY",
+      "Airbnb Inc",
+      "20",
+      "0.82"
+    ],
+    [
+      "ETSY US EQUITY",
+      "Etsy Inc",
+      "45",
+      "0.79"
+    ],
+    [
+      "JOYY US EQUITY",
+      "JOYY Inc",
+      "43",
+      "0.76"
+    ],
+    [
+      "SPHR US EQUITY",
+      "Sphere Entertainment Co",
+      "23",
+      "0.70"
+    ],
+    [
+      "SNAP US EQUITY",
+      "Snap Inc",
+      "590",
+      "0.68"
+    ],
+    [
+      "NFLX US EQUITY",
+      "Netflix Inc",
+      "52",
+      "0.68"
+    ],
+    [
+      "EXPE US EQUITY",
+      "Expedia Group Inc",
+      "12",
+      "0.67"
+    ],
+    [
+      "DUOL US EQUITY",
+      "Duolingo Inc",
+      "18",
+      "0.65"
+    ],
+    [
+      "M US EQUITY",
+      "Macys Inc",
+      "153",
+      "0.65"
+    ],
+    [
+      "9901 HK EQUITY",
+      "New Oriental Education & Technology Group Inc",
+      "593",
+      "0.60"
+    ],
+    [
+      "SKYD US EQUITY",
+      "Skydance Corp",
+      "429",
+      "0.60"
+    ],
+    [
+      "GRND US EQUITY",
+      "Grindr Inc",
+      "171",
+      "0.59"
+    ],
+    [
+      "LULU US EQUITY",
+      "Lululemon Athletica Inc",
+      "26",
+      "0.56"
+    ],
+    [
+      "MSGE US EQUITY",
+      "Madison Square Garden Entertainment Corp",
+      "29",
+      "0.54"
+    ],
+    [
+      "LRN US EQUITY",
+      "Stride Inc",
+      "30",
+      "0.54"
+    ],
+    [
+      "CHWY US EQUITY",
+      "Chewy Inc",
+      "89",
+      "0.51"
+    ],
+    [
+      "ASO US EQUITY",
+      "Academy Sports & Outdoors Inc",
+      "37",
+      "0.50"
+    ],
+    [
+      "PDD US EQUITY",
+      "PDD Holdings Inc",
+      "25",
+      "0.48"
+    ],
+    [
+      "TAL US EQUITY",
+      "TAL Education Group",
+      "227",
+      "0.47"
+    ],
+    [
+      "CVNA US EQUITY",
+      "Carvana Co",
+      "27",
+      "0.44"
+    ],
+    [
+      "1797 HK EQUITY",
+      "East Buy Holding Ltd",
+      "571",
+      "0.41"
+    ],
+    [
+      "ONON US EQUITY",
+      "On Holding AG",
+      "57",
+      "0.39"
+    ],
+    [
+      "9626 HK EQUITY",
+      "Bilibili Inc",
+      "134",
+      "0.36"
+    ],
+    [
+      "1024 HK EQUITY",
+      "Kuaishou Technology",
+      "582",
+      "0.33"
+    ],
+    [
+      "RUM US EQUITY",
+      "RUM Group Inc",
+      "335",
+      "0.32"
+    ],
+    [
+      "LOPE US EQUITY",
+      "Grand Canyon Education Inc",
+      "13",
+      "0.31"
+    ],
+    [
+      "1698 HK EQUITY",
+      "Tencent Music Entertainment Group",
+      "264",
+      "0.30"
+    ],
+    [
+      "PLTK US EQUITY",
+      "Playtika Holding Corp",
+      "549",
+      "0.25"
+    ],
+    [
+      "XYZ US EQUITY",
+      "Block Inc",
+      "11",
+      "0.19"
+    ],
+    [
+      "CCL US EQUITY",
+      "Carnival Corp Ltd",
+      "4",
+      "0.03"
+    ]
+  ],
+  "TIME 코리아밸류업액티브": [
+    [
+      "000660",
+      "SK하이닉스",
+      "177",
+      "20.77"
+    ],
+    [
+      "005930",
+      "삼성전자",
+      "969",
+      "16.76"
+    ],
+    [
+      "105560",
+      "KB금융",
+      "385",
+      "5.46"
+    ],
+    [
+      "402340",
+      "SK스퀘어",
+      "65",
+      "4.48"
+    ],
+    [
+      "055550",
+      "신한지주",
+      "478",
+      "4.05"
+    ],
+    [
+      "005380",
+      "현대차",
+      "139",
+      "3.58"
+    ],
+    [
+      "086790",
+      "하나금융지주",
+      "291",
+      "3.38"
+    ],
+    [
+      "012450",
+      "한화에어로스페이스",
+      "40",
+      "2.67"
+    ],
+    [
+      "000270",
+      "기아",
+      "288",
+      "2.62"
+    ],
+    [
+      "316140",
+      "우리금융지주",
+      "743",
+      "2.25"
+    ],
+    [
+      "018260",
+      "삼성에스디에스",
+      "61",
+      "1.66"
+    ],
+    [
+      "012330",
+      "현대모비스",
+      "45",
+      "1.59"
+    ],
+    [
+      "267250",
+      "HD현대",
+      "98",
+      "1.43"
+    ],
+    [
+      "267260",
+      "HD현대일렉트릭",
+      "26",
+      "1.28"
+    ],
+    [
+      "016360",
+      "삼성증권",
+      "164",
+      "1.25"
+    ],
+    [
+      "017670",
+      "SK텔레콤",
+      "174",
+      "1.18"
+    ],
+    [
+      "078930",
+      "GS",
+      "127",
+      "1.06"
+    ],
+    [
+      "034730",
+      "SK",
+      "18",
+      "1.00"
+    ],
+    [
+      "138040",
+      "메리츠금융지주",
+      "85",
+      "1.00"
+    ],
+    [
+      "032830",
+      "삼성생명",
+      "38",
+      "0.99"
+    ],
+    [
+      "009540",
+      "HD한국조선해양",
+      "42",
+      "0.99"
+    ],
+    [
+      "028050",
+      "삼성E&A",
+      "160",
+      "0.98"
+    ],
+    [
+      "030200",
+      "KT",
+      "227",
+      "0.96"
+    ],
+    [
+      "086280",
+      "현대글로비스",
+      "46",
+      "0.94"
+    ],
+    [
+      "003490",
+      "대한항공",
+      "311",
+      "0.92"
+    ],
+    [
+      "329180",
+      "HD현대중공업",
+      "36",
+      "0.88"
+    ],
+    [
+      "042700",
+      "한미반도체",
+      "53",
+      "0.84"
+    ],
+    [
+      "039490",
+      "키움증권",
+      "37",
+      "0.82"
+    ],
+    [
+      "207940",
+      "삼성바이오로직스",
+      "6",
+      "0.81"
+    ],
+    [
+      "047810",
+      "한국항공우주",
+      "82",
+      "0.80"
+    ],
+    [
+      "000810",
+      "삼성화재",
+      "15",
+      "0.79"
+    ],
+    [
+      "005830",
+      "DB손해보험",
+      "50",
+      "0.78"
+    ],
+    [
+      "278470",
+      "에이피알",
+      "28",
+      "0.78"
+    ],
+    [
+      "062040",
+      "산일전기",
+      "59",
+      "0.75"
+    ],
+    [
+      "006800",
+      "미래에셋증권",
+      "300",
+      "0.72"
+    ],
+    [
+      "033780",
+      "KT&G",
+      "39",
+      "0.61"
+    ],
+    [
+      "071050",
+      "한국금융지주",
+      "42",
+      "0.60"
+    ],
+    [
+      "079550",
+      "LIG디펜스앤에어로스페이스",
+      "15",
+      "0.59"
+    ],
+    [
+      "272210",
+      "한화시스템",
+      "88",
+      "0.55"
+    ],
+    [
+      "090430",
+      "아모레퍼시픽",
+      "39",
+      "0.52"
+    ],
+    [
+      "011070",
+      "LG이노텍",
+      "16",
+      "0.49"
+    ],
+    [
+      "009150",
+      "삼성전기",
+      "5",
+      "0.45"
+    ],
+    [
+      "005940",
+      "NH투자증권",
+      "178",
+      "0.41"
+    ],
+    [
+      "443060",
+      "HD현대마린솔루션",
+      "23",
+      "0.41"
+    ],
+    [
+      "175330",
+      "JB금융지주",
+      "173",
+      "0.39"
+    ],
+    [
+      "004800",
+      "효성",
+      "23",
+      "0.33"
+    ],
+    [
+      "128940",
+      "한미약품",
+      "7",
+      "0.31"
+    ],
+    [
+      "004990",
+      "롯데지주",
+      "112",
+      "0.29"
+    ],
+    [
+      "192820",
+      "코스맥스",
+      "8",
+      "0.25"
+    ],
+    [
+      "011200",
+      "HMM",
+      "108",
+      "0.25"
+    ],
+    [
+      "006260",
+      "LS",
+      "10",
+      "0.21"
+    ],
+    [
+      "403870",
+      "HPSP",
+      "55",
+      "0.21"
+    ],
+    [
+      "014680",
+      "한솔케미칼",
+      "11",
+      "0.20"
+    ],
+    [
+      "058470",
+      "리노공업",
+      "37",
+      "0.19"
+    ],
+    [
+      "282330",
+      "BGF리테일",
+      "14",
+      "0.17"
+    ],
+    [
+      "319660",
+      "피에스케이",
+      "22",
+      "0.17"
+    ],
+    [
+      "095610",
+      "테스",
+      "12",
+      "0.10"
+    ],
+    [
+      "064760",
+      "티씨케이",
+      "6",
+      "0.10"
+    ],
+    [
+      "357780",
+      "솔브레인",
+      "4",
+      "0.09"
+    ]
+  ],
+  "TIME K이노베이션액티브": [
+    [
+      "068270",
+      "셀트리온",
+      "600",
+      "13.89"
+    ],
+    [
+      "207940",
+      "삼성바이오로직스",
+      "84",
+      "12.87"
+    ],
+    [
+      "006400",
+      "삼성SDI",
+      "194",
+      "9.63"
+    ],
+    [
+      "178320",
+      "서진시스템",
+      "2,548",
+      "8.00"
+    ],
+    [
+      "259960",
+      "크래프톤",
+      "350",
+      "7.40"
+    ],
+    [
+      "036570",
+      "NC",
+      "329",
+      "6.56"
+    ],
+    [
+      "035420",
+      "NAVER",
+      "380",
+      "6.56"
+    ],
+    [
+      "196170",
+      "알테오젠",
+      "294",
+      "5.56"
+    ],
+    [
+      "005490",
+      "POSCO홀딩스",
+      "170",
+      "5.10"
+    ],
+    [
+      "373220",
+      "LG에너지솔루션",
+      "141",
+      "5.03"
+    ],
+    [
+      "251270",
+      "넷마블",
+      "1,250",
+      "4.32"
+    ],
+    [
+      "128940",
+      "한미약품",
+      "53",
+      "2.63"
+    ],
+    [
+      "018260",
+      "삼성에스디에스",
+      "70",
+      "2.16"
+    ],
+    [
+      "456010",
+      "아이씨티케이",
+      "574",
+      "2.08"
+    ],
+    [
+      "035720",
+      "카카오",
+      "599",
+      "2.01"
+    ],
+    [
+      "310210",
+      "보로노이",
+      "97",
+      "1.77"
+    ],
+    [
+      "226950",
+      "올릭스",
+      "113",
+      "1.30"
+    ],
+    [
+      "126340",
+      "비나텍",
+      "100",
+      "1.08"
+    ]
+  ],
+  "TIME K컬처액티브": [
+    [
+      "226950",
+      "올릭스",
+      "642",
+      "8.00"
+    ],
+    [
+      "122870",
+      "와이지엔터테인먼트",
+      "1,162",
+      "6.28"
+    ],
+    [
+      "214450",
+      "파마리서치",
+      "214",
+      "6.14"
+    ],
+    [
+      "263750",
+      "펄어비스",
+      "1,310",
+      "5.20"
+    ],
+    [
+      "259960",
+      "크래프톤",
+      "223",
+      "5.11"
+    ],
+    [
+      "462870",
+      "시프트업",
+      "1,553",
+      "5.06"
+    ],
+    [
+      "035760",
+      "CJ ENM",
+      "921",
+      "5.06"
+    ],
+    [
+      "145020",
+      "휴젤",
+      "204",
+      "4.96"
+    ],
+    [
+      "035900",
+      "JYP Ent.",
+      "896",
+      "4.83"
+    ],
+    [
+      "253450",
+      "스튜디오드래곤",
+      "1,402",
+      "4.67"
+    ],
+    [
+      "352820",
+      "하이브",
+      "230",
+      "4.64"
+    ],
+    [
+      "041510",
+      "에스엠",
+      "435",
+      "4.38"
+    ],
+    [
+      "030000",
+      "제일기획",
+      "1,767",
+      "3.94"
+    ],
+    [
+      "036570",
+      "NC",
+      "173",
+      "3.74"
+    ],
+    [
+      "419530",
+      "SAMG엔터",
+      "1,963",
+      "3.47"
+    ],
+    [
+      "079160",
+      "CJ CGV",
+      "5,310",
+      "3.26"
+    ],
+    [
+      "290650",
+      "엘앤씨바이오",
+      "1,262",
+      "3.09"
+    ],
+    [
+      "214320",
+      "이노션",
+      "1,350",
+      "2.69"
+    ],
+    [
+      "251270",
+      "넷마블",
+      "635",
+      "2.38"
+    ],
+    [
+      "161890",
+      "한국콜마",
+      "134",
+      "2.14"
+    ],
+    [
+      "001040",
+      "CJ",
+      "127",
+      "1.99"
+    ],
+    [
+      "192820",
+      "코스맥스",
+      "49",
+      "1.91"
+    ],
+    [
+      "214150",
+      "클래시스",
+      "650",
+      "1.66"
+    ],
+    [
+      "278470",
+      "에이피알",
+      "41",
+      "1.41"
+    ]
+  ],
+  "TIME 코스닥액티브": [
+    [
+      "277810",
+      "레인보우로보틱스",
+      "29",
+      "5.54"
+    ],
+    [
+      "053800",
+      "안랩",
+      "57",
+      "4.23"
+    ],
+    [
+      "108490",
+      "로보티즈",
+      "43",
+      "4.21"
+    ],
+    [
+      "086520",
+      "에코프로",
+      "150",
+      "3.89"
+    ],
+    [
+      "196170",
+      "알테오젠",
+      "60",
+      "3.76"
+    ],
+    [
+      "222800",
+      "심텍",
+      "89",
+      "3.28"
+    ],
+    [
+      "064290",
+      "인텍플러스",
+      "200",
+      "3.08"
+    ],
+    [
+      "247540",
+      "에코프로비엠",
+      "89",
+      "3.06"
+    ],
+    [
+      "058610",
+      "에스피지",
+      "80",
+      "3.04"
+    ],
+    [
+      "059090",
+      "미코",
+      "399",
+      "2.70"
+    ],
+    [
+      "356860",
+      "티엘비",
+      "162",
+      "2.53"
+    ],
+    [
+      "420770",
+      "기가비스",
+      "89",
+      "2.51"
+    ],
+    [
+      "218410",
+      "RFHIC",
+      "99",
+      "2.33"
+    ],
+    [
+      "295310",
+      "에이치브이엠",
+      "100",
+      "2.27"
+    ],
+    [
+      "437730",
+      "삼현",
+      "74",
+      "2.14"
+    ],
+    [
+      "036930",
+      "주성엔지니어링",
+      "40",
+      "2.10"
+    ],
+    [
+      "226950",
+      "올릭스",
+      "50",
+      "1.90"
+    ],
+    [
+      "126340",
+      "비나텍",
+      "50",
+      "1.78"
+    ],
+    [
+      "078600",
+      "대주전자재료",
+      "49",
+      "1.74"
+    ],
+    [
+      "166090",
+      "하나머티리얼즈",
+      "119",
+      "1.73"
+    ],
+    [
+      "031980",
+      "피에스케이홀딩스",
+      "35",
+      "1.61"
+    ],
+    [
+      "290550",
+      "디케이티",
+      "149",
+      "1.58"
+    ],
+    [
+      "095610",
+      "테스",
+      "49",
+      "1.54"
+    ],
+    [
+      "328130",
+      "루닛",
+      "259",
+      "1.54"
+    ],
+    [
+      "039030",
+      "이오테크닉스",
+      "14",
+      "1.49"
+    ],
+    [
+      "080220",
+      "제주반도체",
+      "79",
+      "1.48"
+    ],
+    [
+      "0158S0",
+      "엘리스",
+      "79",
+      "1.42"
+    ],
+    [
+      "240810",
+      "원익IPS",
+      "54",
+      "1.33"
+    ],
+    [
+      "030530",
+      "원익홀딩스",
+      "116",
+      "1.28"
+    ],
+    [
+      "119850",
+      "지엔씨에너지",
+      "120",
+      "1.27"
+    ],
+    [
+      "319660",
+      "피에스케이",
+      "44",
+      "1.26"
+    ],
+    [
+      "356680",
+      "엑스게이트",
+      "119",
+      "1.24"
+    ],
+    [
+      "170920",
+      "엘티씨",
+      "99",
+      "1.23"
+    ],
+    [
+      "468530",
+      "프로티나",
+      "49",
+      "1.22"
+    ],
+    [
+      "310210",
+      "보로노이",
+      "20",
+      "1.21"
+    ],
+    [
+      "347700",
+      "스피어",
+      "143",
+      "1.21"
+    ],
+    [
+      "403870",
+      "HPSP",
+      "81",
+      "1.16"
+    ],
+    [
+      "095340",
+      "ISC",
+      "29",
+      "1.16"
+    ],
+    [
+      "252990",
+      "샘씨엔에스",
+      "249",
+      "1.15"
+    ],
+    [
+      "456160",
+      "지투지바이오",
+      "60",
+      "1.06"
+    ],
+    [
+      "327260",
+      "RF머트리얼즈",
+      "99",
+      "0.99"
+    ],
+    [
+      "010170",
+      "대한광통신",
+      "161",
+      "0.94"
+    ],
+    [
+      "131970",
+      "두산테스나",
+      "39",
+      "0.92"
+    ],
+    [
+      "028300",
+      "HLB",
+      "88",
+      "0.86"
+    ],
+    [
+      "425420",
+      "티에프이",
+      "45",
+      "0.85"
+    ],
+    [
+      "131290",
+      "티에스이",
+      "13",
+      "0.81"
+    ],
+    [
+      "141080",
+      "리가켐바이오",
+      "35",
+      "0.78"
+    ],
+    [
+      "058470",
+      "리노공업",
+      "40",
+      "0.75"
+    ],
+    [
+      "064760",
+      "티씨케이",
+      "12",
+      "0.74"
+    ],
+    [
+      "347850",
+      "디앤디파마텍",
+      "62",
+      "0.69"
+    ],
+    [
+      "067310",
+      "하나마이크론",
+      "83",
+      "0.68"
+    ],
+    [
+      "171090",
+      "선익시스템",
+      "25",
+      "0.63"
+    ],
+    [
+      "089970",
+      "브이엠",
+      "49",
+      "0.61"
+    ],
+    [
+      "084370",
+      "유진테크",
+      "21",
+      "0.56"
+    ],
+    [
+      "092870",
+      "엑시콘",
+      "24",
+      "0.48"
+    ],
+    [
+      "161580",
+      "필옵틱스",
+      "51",
+      "0.46"
+    ],
+    [
+      "290650",
+      "엘앤씨바이오",
+      "60",
+      "0.45"
+    ],
+    [
+      "491000",
+      "리브스메드",
+      "22",
+      "0.37"
+    ]
+  ],
+  "TIME 글로벌휴머노이드로봇산업액티브": [
+    [
+      "277810",
+      "레인보우로보틱스",
+      "72",
+      "12.58"
+    ],
+    [
+      "TSLA US EQUITY",
+      "Tesla Inc",
+      "59",
+      "8.64"
+    ],
+    [
+      "9880 HK EQUITY",
+      "UBTech Robotics Corp Ltd",
+      "2,235",
+      "7.45"
+    ],
+    [
+      "058610",
+      "에스피지",
+      "184",
+      "6.38"
+    ],
+    [
+      "NVDA US EQUITY",
+      "NVIDIA Corp",
+      "96",
+      "5.35"
+    ],
+    [
+      "688017 CH EQUITY",
+      "Leader Harmonious Drive Systems Co Ltd",
+      "298",
+      "5.34"
+    ],
+    [
+      "6268 JP EQUITY",
+      "Nabtesco Corp",
+      "448",
+      "4.34"
+    ],
+    [
+      "6258 JP EQUITY",
+      "Hirata Corp",
+      "488",
+      "4.24"
+    ],
+    [
+      "TER US EQUITY",
+      "Teradyne Inc",
+      "44",
+      "4.22"
+    ],
+    [
+      "108490",
+      "로보티즈",
+      "41",
+      "3.67"
+    ],
+    [
+      "6861 JP EQUITY",
+      "Keyence Corp",
+      "88",
+      "3.50"
+    ],
+    [
+      "601689 CH EQUITY",
+      "Ningbo Tuopu Group Co Ltd",
+      "1,121",
+      "3.41"
+    ],
+    [
+      "2050 HK EQUITY",
+      "Zhejiang Sanhua Intelligent Controls Co Ltd",
+      "2,729",
+      "2.98"
+    ],
+    [
+      "437730",
+      "삼현",
+      "109",
+      "2.88"
+    ],
+    [
+      "601100 CH EQUITY",
+      "Jiangsu Hengli Hydraulic Co Ltd",
+      "440",
+      "2.88"
+    ],
+    [
+      "002472 C2 EQUITY",
+      "Zhejiang Shuanghuan Driveline Co Ltd",
+      "862",
+      "2.27"
+    ],
+    [
+      "002747 CH EQUITY",
+      "Estun Automation Co Ltd",
+      "1,264",
+      "2.20"
+    ],
+    [
+      "HSAI US EQUITY",
+      "Hesai Group",
+      "377",
+      "2.08"
+    ],
+    [
+      "6954 JP EQUITY",
+      "FANUC Corp",
+      "124",
+      "1.82"
+    ],
+    [
+      "688585 CH EQUITY",
+      "Swancor Advanced Materials Co Ltd",
+      "164",
+      "1.79"
+    ],
+    [
+      "603119 CH EQUITY",
+      "Zhejiang Rongtai Electric Material Co Ltd",
+      "496",
+      "1.71"
+    ],
+    [
+      "300124 CH EQUITY",
+      "Shenzhen Inovance Technology Co Ltd",
+      "424",
+      "1.46"
+    ],
+    [
+      "AGLT US EQUITY",
+      "Agility Robotics Inc",
+      "344",
+      "1.40"
+    ],
+    [
+      "ANT US EQUITY",
+      "Anthropic PBC",
+      "28",
+      "1.39"
+    ],
+    [
+      "603486 CH EQUITY",
+      "Ecovacs Robotics Co Ltd",
+      "344",
+      "1.18"
+    ],
+    [
+      "307950",
+      "현대오토에버",
+      "8",
+      "1.09"
+    ],
+    [
+      "300433 CH EQUITY",
+      "Lens Technology Co Ltd",
+      "701",
+      "1.04"
+    ],
+    [
+      "8137 JP EQUITY",
+      "Sun-Wa Technos Corp",
+      "65",
+      "0.68"
+    ]
+  ]
+}
